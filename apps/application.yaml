@@ -13,7 +13,7 @@ spec:
     namespace: guestbook
     server: 'https://kubernetes.default.svc'
   syncpolicy:
-    automated:  {}
+    automated: {}
       #purne: true
       #selfHeal: true
     syncOptions:
